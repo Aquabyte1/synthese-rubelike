@@ -32,17 +32,16 @@ Ce qui est important pour ce public : Étudiants Programme TIM
 <!-- Au minimum 4 éléments présentés : au moins fun, flow, mécaniques ou boucle/phases de jeu, agentivité ou narration -->
 
 - **Le fun** (source de plaisir pour ce type de joueur, sans utiliser le mot fun) : une grande satisfaction vennant du principe simple du plus gros chiffre = content et le plaisir de pouvoir moquer ton ami quand tu bat son record
-- **Le flow** (comment le défi s'équilibre avec les capacités du joueur) : tu peux durer probablement 8 à 20 minutes sans trop savoir quoi aller chercher comme upgrades  
+- **Le flow** (comment le défi s'équilibre avec les capacités du joueur) : tu peux durer probablement 8 à 20 minutes sans trop savoir quoi aller chercher comme technologies et reliques  
 - **Les mécaniques** :
     - Objectif, condition de victoire, condition de défaite : Nombre de vague survécu le plus haut possible
-    - Mécanique cœur : achat de paquet de carte d'abilités
-    - Mécanique secondaire : 
+    - Mécanique cœur : achat de paquet de carte de technologies
+    - Mécanique secondaire : Magazin spécial à chaque 4 tour ou tu peut acheter des artéfactes, qui te donne un pouvoir temporaire avec un cooldown dont tu as une limite de 3 (que tu gagnes aussi à chaque boss au 10 vagues) et des cartes sans avoir besoin de se fier à la chance
 - **La boucle et les phases de jeu** :
-    - Boucle (action → rétroaction → récompense) : ...
+    - Boucle (action → rétroaction → récompense) : Tue tout les ennemis de ta vague - Obtien des crédits - Tu peut acheter un paquet de cartes de technologies ou économiser pour le prochain magazin
     - Phase 1 : ... (transition : ...)
     - Phase 2 : ... (transition : ...)
 - **L'agentivité** (quels choix significatifs a le joueur ?) : Choix d'agencement entre les cartes qui sont offertes dans le but de les faire fonctionner ensemble pour atteindre un but qui peux aider à survivre plus de vagues (différents *builds*)
-- **La narration** (personnage, désir, besoin, lien avec la mécanique cœur) : ...
 
 ### En quoi le concept répond aux attentes du public
 
@@ -50,13 +49,12 @@ Le jeu à une entrée facile, simple et gratuite, ce qui est rare en roguelike.
 
 ## 3. La direction artistique (moodboard)
 
-Insérez l'image ici
 ![Image du jeu](/jeu.png)
 
-- Style visuel (pixel art, 2D dessiné, 3D, etc.) et pourquoi il convient au jeu : minimaliste 3d basée sur des géométrie simple
+- Style visuel (pixel art, 2D dessiné, 3D, etc.) et pourquoi il convient au jeu : minimaliste 2d basée sur des géométrie simple
 - Palette (nommez l'ambiance, ex. : Sunset Miami vibe) : customisable, s'adapte avec la couleur de fond d'écran de la character sheet
     - Quel est le lien avec le projet? Jeux peut couvrir l'écran ou être minimalisé sur le coté de la character sheet et doit donc suivre le style visuel et être simple.
-- Typographies (au moins 2 graisses, pour le titre et l'interface) : 
+- Typographies (au moins 2 graisses, pour le titre et l'interface) : Suis encore une fois le style choisi de la character sheet
     - Quel est le lien avec le projet? ...
 - Ambiance sonore et musique : ambiance 8 bit moderne avec une soundtrack qui jou aléatoirement des chansons qui flow les unes dans les autres peut importe l'ordre avec un style similaire.
 
@@ -93,29 +91,29 @@ Insérez l'image ici
 - Tâche : ...
 - Tâche : ...
 - Tâche : ...
-- Intervenants : Dévelopeur indé
+- Intervenants : Dévelopeur indé, Compositeur, 
 - Livrable de fin de phase : ...
 
 ### Opération
 
-- Tâche : ...
-- Tâche : ...
-- Tâche : ...
-- Intervenants : ...
-- Livrable (ou mesure de succès) : ...
+- Tâche : Donner la récompense du top 3 de la session à la fin de session.
+- Tâche : S'assurer qu'un build ne sois pas *op*/plus fort que tout et faire des *nerf*/*buffs* au besoin
+- Tâche : S'assurer qu'une méthode de triche soi bloqué si une est trouvé
+- Intervenants : Développeur indé
+- Livrable (ou mesure de succès) : au moin 20 joueurs par groupe de session ont complété une partie et sont donc sur le leaderboard (donc 100-120 joueurs environ total.)
 
 ### Les risques
 
-- Risque 1 : ... (solution : ...)
-- Risque 2 : ... (solution : ...)
+- Risque 1 : Manque de motivation (solution : Travailler sur le projet un peu à tout les jours afin de ne pas brûler.)
+- Risque 2 : Manque d'inspiration sur les technologies/artéfactes (solution : Demander de l'aide à des camarades de classe et peut être faire un formulaire de suggestion pour les élèves du cégep.)
 
 ## 6. Le plan de financement
 
 | Palier | Récompense |
 |---|---|
-| 1 | ... |
-| 2 | ... |
-| 3 | ... |
+|  | ... |
+| Assets du jeu finis | Boite de donuts |
+| Jeu fini | Party pizza |
 
 - Promotion de la campagne (1 stratégie) : Convaincre des prof de mentionner le jeux/me laisser présenter le jeux et la récompense de 1ère place (pourquoi elle rejoint le public cible : On atteint facilement tout le public cible sans avoir de dépenser d'argent)
 
