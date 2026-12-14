@@ -9,7 +9,7 @@ Phrase choc : Rubelike, le tower defense roguelike qui vous permet de
 
 ### Le public cible
 
-Nommer le public cible (ex. : les joueurs de 16 à 25 ans qui aiment les jeux de plateforme difficiles) : ...
+Nommer le public cible (ex. : les joueurs de 16 à 25 ans qui aiment les jeux de plateforme difficiles) : Joeurs avec esprits compétitifs et gens qui s'ennuient durant les pauses.
 
 Ce qui est important pour ce public : Étudiants Programme TIM
 
@@ -24,14 +24,14 @@ Ce qui est important pour ce public : Étudiants Programme TIM
 
 - Catégorie et genre : Tower defense roguelike
 - Plateforme(s) : Feuille de personnage TIM (navigateurs)
-- Le concept en une phrase (un personnage, un objectif, un obstacle) : ...
+- Le concept en une phrase (un personnage, un objectif, un obstacle) : Défendre son cube des ennemis se dirigeant vers lui en les visant et améliorant ses capacités
 - Durée d'une partie et rejouabilité (pourquoi recommencer ?) : 8 à 40 minutes, rejouer pour battre ses amis lorsqu'ils battent ton record, améliorer ton record quand tu remarque avoir fait une erreur et pour essayer d'être le meilleur joueur à la fin de la session afin d'obtenir un prix.
 
 ### Les éléments importants appliqués au projet
 
 <!-- Au minimum 4 éléments présentés : au moins fun, flow, mécaniques ou boucle/phases de jeu, agentivité ou narration -->
 
-- **Le fun** (source de plaisir pour ce type de joueur, sans utiliser le mot fun) : ...
+- **Le fun** (source de plaisir pour ce type de joueur, sans utiliser le mot fun) : une grande satisfaction vennant du principe simple du plus gros chiffre = content et le plaisir de pouvoir moquer ton ami quand tu bat son record
 - **Le flow** (comment le défi s'équilibre avec les capacités du joueur) : tu peux durer probablement 8 à 20 minutes sans trop savoir quoi aller chercher comme upgrades  
 - **Les mécaniques** :
     - Objectif, condition de victoire, condition de défaite : Nombre de vague survécu le plus haut possible
@@ -57,7 +57,7 @@ Insérez l'image ici
     - Quel est le lien avec le projet? Jeux peut couvrir l'écran ou être minimalisé sur le coté de la character sheet et doit donc suivre le style visuel et être simple.
 - Typographies (au moins 2 graisses, pour le titre et l'interface) : 
     - Quel est le lien avec le projet? ...
-- Ambiance sonore et musique : ...
+- Ambiance sonore et musique : ambiance 8 bit moderne avec une soundtrack qui jou aléatoirement des chansons qui flow les unes dans les autres peut importe l'ordre avec un style similaire.
 
 ## 4. La maquette
 
@@ -76,7 +76,7 @@ Insérez l'image ici
 - Tâche : ...
 - Tâche : ...
 - Tâche : ...
-- Intervenants : ...
+- Intervenants : Dévelopeur indé
 - Livrable de fin de phase : ...
 
 ### Production
@@ -84,7 +84,7 @@ Insérez l'image ici
 - Tâche : ...
 - Tâche : ...
 - Tâche : ...
-- Intervenants : ...
+- Intervenants : Dévelopeur indé
 - Livrable de fin de phase : ...
 
 ### Postproduction
@@ -92,7 +92,7 @@ Insérez l'image ici
 - Tâche : ...
 - Tâche : ...
 - Tâche : ...
-- Intervenants : ...
+- Intervenants : Dévelopeur indé
 - Livrable de fin de phase : ...
 
 ### Opération
@@ -116,13 +116,13 @@ Insérez l'image ici
 | 2 | ... |
 | 3 | ... |
 
-- Promotion de la campagne (1 stratégie) : ... (pourquoi elle rejoint le public cible : ...)
+- Promotion de la campagne (1 stratégie) : Convaincre des prof de mentionner le jeux/me laisser présenter le jeux et la récompense de 1ère place (pourquoi elle rejoint le public cible : On atteint facilement tout le public cible sans avoir de dépenser d'argent)
 
 ## 7. La conclusion
 
-- Ce qui rend le projet innovant : ...
-- Ce qui le distingue de la concurrence : ...
-- Pourquoi il pourrait attirer des contributeurs : ...
+- Ce qui rend le projet innovant : Il n'y a rien de la sorte en ce moment sur le site de la character sheet
+- Ce qui le distingue de la concurrence : Le jeux n'est pas trop complexe tout en retenant des possibilités de combo et d'expression de talent.
+- Pourquoi il pourrait attirer des contributeurs : Des contributeurs ne seraient pas nécessaire pour un petit projet de cette taille
 
 ## 8. Sources et crédits
 
