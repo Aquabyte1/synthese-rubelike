@@ -51,6 +51,7 @@ Le jeu à une entrée facile, simple et gratuite, ce qui est rare en roguelike.
 ## 3. La direction artistique (moodboard)
 
 Insérez l'image ici
+![Image du jeu](/jeu.png)
 
 - Style visuel (pixel art, 2D dessiné, 3D, etc.) et pourquoi il convient au jeu : minimaliste 3d basée sur des géométrie simple
 - Palette (nommez l'ambiance, ex. : Sunset Miami vibe) : customisable, s'adapte avec la couleur de fond d'écran de la character sheet
