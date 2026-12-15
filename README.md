@@ -81,10 +81,10 @@ Le jeu à une entrée facile, simple et gratuite, ce qui est rare en roguelike.
 
 ### Production
 
-- Tâche : Programmer le cœur du jeu (cube, tir/visée, déplacement des ennemis, points de vie, génération des vagues)
+- Tâche : Créer les textures pour les artéfactes et technologies
 - Tâche : Créer les boss (aux 10 vagues) et les variantes d'ennemis (rapide, résistant, etc.)
 - Tâche : Créer le leaderboard et la sauvegarde du meilleur score.
-- Intervenants : Dévelopeur indé
+- Intervenants : Dévelopeur indé, Artiste 2d
 - Livrable de fin de phase : Gameplay complet
 
 ### Postproduction
