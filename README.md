@@ -62,7 +62,8 @@ Le jeu à une entrée facile, simple et gratuite, ce qui est rare en roguelike.
 
 - Croquis de l'interface (écran principal, HUD, menu) :
 
-Insérez l'image ici
+![Image du jeu](/jeu2.png)
+![Image du jeu](/jeu3.png)
 
 - Diagramme des mécaniques ou phases de jeu (phases, conditions de transition, victoire et défaite) :
 
